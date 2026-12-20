@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is the old fork and is no longer maintained.** Development has moved to the standalone repository <https://github.com/Minerva2024/PerfOverlay>. Please head there for the latest releases and release notes. This repository is kept as a historical archive only.
+
 <p align="center">
   <img src="docs/logo.png" width="96" height="96" alt="PerfOverlay">
 </p>

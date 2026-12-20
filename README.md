@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **本仓库是原 fork，现已停止维护。** 后续更新已迁移至独立仓库 <https://github.com/Minerva2024/PerfOverlay>，请前往新仓库获取最新版本与发行说明。本仓库仅保留作历史归档。
+
 <p align="center">
   <img src="docs/logo.png" width="96" height="96" alt="PerfOverlay">
 </p>
