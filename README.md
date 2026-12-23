@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **本仓库是原 fork，现已停止维护。** 后续更新已迁移至独立仓库 <https://github.com/Minerva2024/PerfOverlay>，请前往新仓库获取最新版本与发行说明。本仓库仅保留作历史归档。
+> **本仓库是原 fork，现已停止维护。** 后续更新已迁移至独立仓库 <https://github.com/Minerva2024/HUDNote>，请前往新仓库获取最新版本与发行说明。本仓库仅保留作历史归档。
 
 <p align="center">
   <img src="docs/logo.png" width="96" height="96" alt="PerfOverlay">
@@ -131,7 +131,7 @@
 
 ## 下载与使用
 
-1. 到 [Releases](https://github.com/Minerva2024/PerfOverlay/releases/latest) 下载 `PerfOverlay-2.4.5.exe`。
+1. 到 [Releases](https://github.com/Minerva2024/HUDNote/releases/latest) 下载 `PerfOverlay-2.4.5.exe`。
 2. 双击运行。首次启动会请求一次管理员权限，用来采集帧数。如果拒绝提权，程序照常运行，但真实帧、1% Low、帧时和 FPS 开不了 ETW 会话，会隐藏；CPU使用率、内存使用率、显存使用率、GPU使用率、GPU温度，还有走 ACPI 兜底的 CPU温度（能读到的话）照常显示，CPU功耗因为需要 PawnIO 权限也隐藏。
 3. 双击托盘图标，或者右键选「控制面板」，打开设置面板。
 4. 白名单默认开启而且是空的。先到「行为 → 白名单程序」点「添加白名单程序」，勾选要显示浮窗的程序，确认之后浮窗才会出现；不配置的话不会采集，也不会显示任何浮窗。
@@ -143,7 +143,7 @@
 
 ## 更新记录
 
-各版本的发行说明见 [Releases](https://github.com/Minerva2024/PerfOverlay/releases)，包含本修改版的全部版本记录。
+各版本的发行说明见 [Releases](https://github.com/Minerva2024/HUDNote/releases)，包含本修改版的全部版本记录。
 
 ## 开源组件
 
@@ -157,8 +157,8 @@
 
 ## 来源与致谢
 
-本仓库（<https://github.com/Minerva2024/PerfOverlay>）是 [cjx2022/PerfOverlay](https://github.com/cjx2022/PerfOverlay) 的修改版，基于原作者 BillChen 的 v1.2.3.1（MIT，© 2026 BillChen）fork。v2.x 起界面只留简体中文，浮窗改成纯展示，加入了进程白名单和跟随采集目标，去掉了联网更新，后来又加了生成帧显示、功耗读数和分组显示。这里不是原作者发布的版本，与原作者没有隶属或背书关系，原版权与许可声明保留在 [LICENSE](LICENSE) 里。README 里的截图都由本版本实机渲染，用 `--shot` 生成。
+本仓库（<https://github.com/Minerva2024/HUDNote>）是 [cjx2022/PerfOverlay](https://github.com/cjx2022/PerfOverlay) 的修改版，基于原作者 BillChen 的 v1.2.3.1（MIT，© 2026 BillChen）fork。v2.x 起界面只留简体中文，浮窗改成纯展示，加入了进程白名单和跟随采集目标，去掉了联网更新，后来又加了生成帧显示、功耗读数和分组显示。这里不是原作者发布的版本，与原作者没有隶属或背书关系，原版权与许可声明保留在 [LICENSE](LICENSE) 里。README 里的截图都由本版本实机渲染，用 `--shot` 生成。
 
 ## 许可
 
-[MIT](LICENSE) © 2026 BillChen（原作）· © 2026 Minerva（修改）· 更新记录见 [Releases](https://github.com/Minerva2024/PerfOverlay/releases)
+[MIT](LICENSE) © 2026 BillChen（原作）· © 2026 Minerva（修改）· 更新记录见 [Releases](https://github.com/Minerva2024/HUDNote/releases)
